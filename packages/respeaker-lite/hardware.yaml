@@ -208,7 +208,7 @@ respeaker_lite:
 external_components:
   - source:
       type: git
-      url: https://github.com/formatBCE/Respeaker-ESPHome-integration
+      url: https://github.com/JamesBHelix/Respeaker-ESPHome-integration
       ref: ${respeaker_lite_ref}
     components:
       - respeaker_lite
